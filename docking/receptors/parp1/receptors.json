@@ -1,0 +1,312 @@
+{
+  "PARP1": {
+    "pdb": "docking/receptors/parp1/prepared_receptors/pdb/PARP1.pdb",
+    "pdbqt": "docking/receptors/parp1/prepared_receptors/pdbqt/PARP1.pdbqt",
+    "center": [
+      -37.55087661743164,
+      6.493124485015869,
+      -7.791040897369385
+    ],
+    "size": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "exhaustiveness": 16,
+    "detected_ligand_resname": "3JD",
+    "detected_ligand_chain": "A",
+    "detected_ligand_natoms": 24,
+    "water_source": "crystal_box",
+    "n_waters": 28,
+    "waters": [
+      {
+        "chain": "A",
+        "resseq": 9103,
+        "bfactor": 42.32,
+        "xyz": [
+          -34.777,
+          12.65,
+          -8.661
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9104,
+        "bfactor": 26.0,
+        "xyz": [
+          -45.136,
+          0.013,
+          -5.399
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9105,
+        "bfactor": 29.49,
+        "xyz": [
+          -40.451,
+          3.438,
+          -9.966
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9106,
+        "bfactor": 25.9,
+        "xyz": [
+          -35.485,
+          11.308,
+          -6.382
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9108,
+        "bfactor": 42.8,
+        "xyz": [
+          -31.795,
+          15.057,
+          -17.417
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9116,
+        "bfactor": 32.03,
+        "xyz": [
+          -35.996,
+          -2.189,
+          -9.839
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9117,
+        "bfactor": 54.69,
+        "xyz": [
+          -32.662,
+          7.901,
+          -6.591
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9123,
+        "bfactor": 45.98,
+        "xyz": [
+          -33.093,
+          13.815,
+          -15.37
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9127,
+        "bfactor": 40.45,
+        "xyz": [
+          -33.499,
+          0.298,
+          -0.563
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9138,
+        "bfactor": 52.74,
+        "xyz": [
+          -34.31,
+          12.433,
+          -13.079
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9147,
+        "bfactor": 46.12,
+        "xyz": [
+          -41.423,
+          -2.315,
+          -7.519
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9154,
+        "bfactor": 49.46,
+        "xyz": [
+          -32.432,
+          1.926,
+          -2.43
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9166,
+        "bfactor": 46.91,
+        "xyz": [
+          -33.432,
+          7.334,
+          -9.145
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9168,
+        "bfactor": 42.31,
+        "xyz": [
+          -35.753,
+          -0.182,
+          -2.061
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9190,
+        "bfactor": 27.35,
+        "xyz": [
+          -44.019,
+          3.432,
+          -4.874
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9213,
+        "bfactor": 27.67,
+        "xyz": [
+          -36.077,
+          10.551,
+          -14.434
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9219,
+        "bfactor": 32.24,
+        "xyz": [
+          -40.087,
+          3.937,
+          -1.011
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9222,
+        "bfactor": 32.09,
+        "xyz": [
+          -34.527,
+          9.336,
+          -4.87
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9252,
+        "bfactor": 31.24,
+        "xyz": [
+          -46.116,
+          0.251,
+          1.777
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9253,
+        "bfactor": 46.53,
+        "xyz": [
+          -42.806,
+          -2.483,
+          -0.543
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9260,
+        "bfactor": 38.6,
+        "xyz": [
+          -38.669,
+          -2.078,
+          -9.486
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9269,
+        "bfactor": 45.53,
+        "xyz": [
+          -36.086,
+          2.265,
+          -10.421
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9271,
+        "bfactor": 48.13,
+        "xyz": [
+          -41.638,
+          0.525,
+          -3.419
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9272,
+        "bfactor": 35.29,
+        "xyz": [
+          -39.308,
+          0.115,
+          -11.696
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9292,
+        "bfactor": 46.67,
+        "xyz": [
+          -29.347,
+          11.52,
+          -0.731
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9294,
+        "bfactor": 51.55,
+        "xyz": [
+          -43.092,
+          -1.555,
+          -4.502
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9297,
+        "bfactor": 45.71,
+        "xyz": [
+          -34.127,
+          8.316,
+          -13.964
+        ]
+      },
+      {
+        "chain": "A",
+        "resseq": 9307,
+        "bfactor": 57.44,
+        "xyz": [
+          -33.26,
+          5.293,
+          -13.15
+        ]
+      }
+    ],
+    "waters_dropped_clash": [],
+    "source": "7kk5_chain_a",
+    "crystal": "docking/structures/PARP1_7KK5_chainA.pdb",
+    "residue_numbering": "pdb_auth",
+    "residue_offset_applied": 0,
+    "rdock_prm": "docking/receptors/parp1/rdock/PARP1.prm",
+    "rdock_as": "docking/receptors/parp1/rdock/PARP1.as",
+    "rdock_mol2": "docking/receptors/parp1/rdock/PARP1_protein.mol2"
+  }
+}

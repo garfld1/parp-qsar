@@ -1,0 +1,21 @@
+[
+  {
+    "target": "PARP1",
+    "mol2": "docking/receptors/parp1/rdock/PARP1_protein.mol2",
+    "prm": "docking/receptors/parp1/rdock/PARP1.prm",
+    "as": "docking/receptors/parp1/rdock/PARP1.as",
+    "ptr_mode": "tyr",
+    "center": [
+      -37.55087661743164,
+      6.493124485015869,
+      -7.791040897369385
+    ],
+    "radius": 10.0,
+    "mapper": "RbtSphereSiteMapper",
+    "rbcavity_volume_lines": [
+      "Total volume 1108.62 A^3",
+      "Cavity #1\tSize=8869 points; Vol=1108.62 A^3; Min=(-46,-2.5,-14.5); Max=(-29.5,15.5,-0.5); Center=(-37.8207,4.81977,-7.69461); Extent=(16.5,18,14)"
+    ],
+    "n_rbcavity_warnings": 3012
+  }
+]
